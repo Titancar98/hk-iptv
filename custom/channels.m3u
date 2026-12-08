@@ -1,0 +1,4 @@
+#EXTM3U
+# 在这里添加你自己的公开合法自定义直播源（可选），格式示例：
+# #EXTINF:-1 tvg-name="频道名" tvg-logo="台标URL" group-title="香港频道",频道名
+# https://example.com/stream.m3u8
