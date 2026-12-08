@@ -1,4 +1,4 @@
 #EXTM3U
-# 在这里添加你自己的公开合法自定义直播源（可选），格式示例：
-# #EXTINF:-1 tvg-name="频道名" tvg-logo="台标URL" group-title="香港频道",频道名
-# https://example.com/stream.m3u8
+# 自定义必保留频道（不会被海外 Actions 测活误过滤，可在此追加你自己确认可用的公开合法源）
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31 (香港电台31)" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港频道",RTHK TV 31 (香港电台31)
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8

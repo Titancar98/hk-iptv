@@ -19,10 +19,16 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 SOURCES: list[tuple[str, str]] = [
+    # iptv-org/iptv
     ("香港频道", "https://iptv-org.github.io/iptv/countries/hk.m3u"),
     ("澳门频道", "https://iptv-org.github.io/iptv/countries/mo.m3u"),
     ("台湾频道", "https://iptv-org.github.io/iptv/countries/tw.m3u"),
     ("内地频道", "https://iptv-org.github.io/iptv/countries/cn.m3u"),
+    # Free-TV/IPTV
+    ("香港频道", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hong_kong.m3u8"),
+    ("澳门频道", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_macau.m3u8"),
+    ("台湾频道", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_taiwan.m3u8"),
+    ("内地频道", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8"),
 ]
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -238,6 +244,8 @@ def main() -> int:
     write_txt(ROOT_DIR / "hk_full.txt", hk_full)
     print(f"Wrote full playlists: all={len(all_channels)}, hk={len(hk_full)}")
 
+    custom_urls = {ch.url for ch in custom_channels}
+
     if args.no_check:
         alive_channels = all_channels
     else:
@@ -246,8 +254,11 @@ def main() -> int:
             future_map = {
                 pool.submit(check_stream, ch, args.timeout): idx
                 for idx, ch in enumerate(all_channels)
+                if ch.url not in custom_urls
             }
-            alive_indices: set[int] = set()
+            alive_indices: set[int] = {
+                idx for idx, ch in enumerate(all_channels) if ch.url in custom_urls
+            }
             for fut in concurrent.futures.as_completed(future_map):
                 idx = future_map[fut]
                 try:

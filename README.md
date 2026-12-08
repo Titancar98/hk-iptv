@@ -2,7 +2,7 @@
 
 自动聚合与测活的公开免费电视频道订阅源，按地区分组：**香港频道 / 澳门频道 / 台湾频道 / 内地频道**。
 
-> **合规声明**：本仓库仅聚合 [iptv-org/iptv](https://github.com/iptv-org/iptv) 等开源社区维护的公开、合法免费直播源，不收录、不提供任何盗版或破解的付费频道。
+> **合规声明**：本仓库仅聚合 [iptv-org/iptv](https://github.com/iptv-org/iptv) 与 [Free-TV/IPTV](https://github.com/Free-TV/IPTV) 等开源社区维护的公开、合法免费直播源，不收录、不提供任何盗版或破解的付费频道。
 
 ## 订阅链接（Raw）
 
