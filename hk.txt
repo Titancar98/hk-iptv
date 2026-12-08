@@ -1,0 +1,3 @@
+香港频道,#genre#
+Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
+ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
