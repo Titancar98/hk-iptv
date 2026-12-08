@@ -69,6 +69,22 @@ def fetch_text(url: str, timeout: int = 20) -> str:
         return resp.read().decode("utf-8", errors="replace")
 
 
+def extract_extinf_name(line: str, fallback: str = "Unknown") -> str:
+    """Extract channel display name after the comma outside quoted attributes."""
+    in_quotes = False
+    comma_idx = -1
+    for idx, ch in enumerate(line):
+        if ch == '"':
+            in_quotes = not in_quotes
+        elif ch == "," and not in_quotes:
+            comma_idx = idx
+            break
+    if comma_idx == -1:
+        return fallback
+    name = line[comma_idx + 1 :].strip()
+    return name or fallback
+
+
 def parse_m3u(content: str, default_group: str) -> list[Channel]:
     channels: list[Channel] = []
     lines = [line.strip() for line in content.splitlines() if line.strip()]
@@ -77,7 +93,7 @@ def parse_m3u(content: str, default_group: str) -> list[Channel]:
         line = lines[i]
         if line.startswith("#EXTINF:"):
             attrs = dict(EXTINF_ATTR_RE.findall(line))
-            name = line.split(",", 1)[1].strip() if "," in line else "Unknown"
+            name = extract_extinf_name(line, fallback="Unknown")
             group = default_group or attrs.get("group-title") or "其他频道"
             extra: list[str] = []
             i += 1
@@ -111,7 +127,7 @@ def parse_custom_m3u(path: Path) -> list[Channel]:
         line = lines[i]
         if line.startswith("#EXTINF:"):
             attrs = dict(EXTINF_ATTR_RE.findall(line))
-            name = line.split(",", 1)[1].strip() if "," in line else "Custom"
+            name = extract_extinf_name(line, fallback="Custom")
             group = attrs.get("group-title") or "自定义频道"
             extra: list[str] = []
             i += 1

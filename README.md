@@ -10,12 +10,13 @@
 
 | 文件 | 说明 | Raw 订阅地址 |
 | :--- | :--- | :--- |
-| `playlist.m3u` | **推荐** 经自动测活的全部分组（香港 / 澳门 / 台湾 / 内地） | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/playlist.m3u` |
+| `verified.m3u` | **最推荐（本机实测纯净版）** 仅保留实测可播的 92 个频道，按速率排序 | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/verified.m3u` |
+| `playlist.m3u` | 每天自动测活的全部分组（香港 / 澳门 / 台湾 / 内地） | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/playlist.m3u` |
 | `hk.m3u` | 经自动测活的纯香港频道 | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/hk.m3u` |
 | `playlist_full.m3u` | 完整未过滤版本（适合部分仅限亚洲/本地网络可播的频道） | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/playlist_full.m3u` |
 | `hk_full.m3u` | 纯香港完整未过滤版本 | `https://raw.githubusercontent.com/Titancar98/hk-iptv/main/hk_full.m3u` |
 
-> 同名 `.txt` 文件（如 `playlist.txt`、`hk.txt`）也会同步生成，兼容支持 TXT 格式的播放器。
+> 同名 `.txt` 文件（如 `verified.txt`、`playlist.txt`、`hk.txt`）也会同步生成，兼容支持 TXT 格式的播放器。
 
 ## 为什么同时提供「测活版」和「完整版」？
 
