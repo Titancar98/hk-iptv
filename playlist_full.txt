@@ -31,7 +31,6 @@ TDM Sports (720p),https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 
 台湾频道,#genre#
-Animax Asia Taiwan,http://125.227.210.55:3056/VideoInput/play.ts
 AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts
 Beautiful Life TV (720p),https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 CGNTV Chinese (1080p),https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
