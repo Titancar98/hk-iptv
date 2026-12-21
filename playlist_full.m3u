@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated: 2026-12-20 07:23:53 UTC | Channels: 242
+# Updated: 2026-12-21 08:08:16 UTC | Channels: 242
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31 (香港电台31)" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港频道",RTHK TV 31 (香港电台31)
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-name="Asian Drama (1080p)" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="香港频道",Asian Drama (1080p)
@@ -259,8 +259,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-name="Guangzhou TV" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="内地频道",Guangzhou TV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-name="Guizhou TV (576p)" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="内地频道",Guizhou TV (576p)
-http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
+#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-name="Guizhou TV (2160p)" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="内地频道",Guizhou TV (2160p)
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="内地频道",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="内地频道",Harbin Movie Channel
