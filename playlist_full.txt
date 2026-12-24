@@ -25,10 +25,10 @@ TVB Finance (Sports & Information Channel),https://tvp22.sky4k.top/index2.php
 Canal Macau (720p) [Not 24/7],https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 TDM Entertainment (720p),https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-TDM Information (720p) [Not 24/7],https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 TDM Ou Mun (720p),http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDM Sports (720p),https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+TDM Information,https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
 台湾频道,#genre#
 AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts
@@ -151,7 +151,7 @@ Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-Harbin Movie Channel,https://stream.hrbtv.net/yspd/playlist.m3u8
+Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hebi News Channel (480p) [Not 24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 Heilongjiang TV (1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
