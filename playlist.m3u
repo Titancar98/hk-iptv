@@ -1,11 +1,19 @@
 #EXTM3U
-# Updated: 2026-12-24 08:03:34 UTC | Channels: 96
+# Updated: 2026-12-25 08:22:32 UTC | Channels: 105
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31 (香港电台31)" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港频道",RTHK TV 31 (香港电台31)
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-name="HOY 76" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" group-title="香港频道",HOY 76
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+#EXTINF:-1 tvg-id="HOY77.hk@SD" tvg-name="HOY 77" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png" group-title="香港频道",HOY 77
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-name="HOY 78" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" group-title="香港频道",HOY 78
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV (1080p)" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港频道",Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-name="ViuTV (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" group-title="香港频道",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTVsix.hk@SD" tvg-name="ViuTVsix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png" group-title="香港频道",ViuTVsix
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-id="LotusTV.mo@SD" tvg-name="Lotus TV (720p)" tvg-logo="https://i.imgur.com/7j8Lnog.png" group-title="澳门频道",Lotus TV (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
@@ -13,8 +21,12 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese (1080p)" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台湾频道",CGNTV Chinese (1080p)
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment.tw@SD" tvg-name="CTi Entertainment" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="台湾频道",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-name="Dali TV (720p)" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台湾频道",Dali TV (720p)
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="EBCVariety.tw@SD" tvg-name="EBC Variety" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="台湾频道",EBC Variety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-id="Good2.tw@SD" tvg-name="Good 2 (720p)" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台湾频道",Good 2 (720p)
 https://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-name="Good TV (Taiwan) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台湾频道",Good TV (Taiwan) (720p) [Not 24/7]
@@ -27,6 +39,10 @@ https://lbs-us1.suprememastertv.com/720p.m3u8
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia (1080p)" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台湾频道",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="VideolandDrama.tw@SD" tvg-name="Videoland Drama" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="台湾频道",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-id="VideolandSports.tw@SD" tvg-name="Videoland Sports" tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="台湾频道",Videoland Sports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-name="WXTV (480p)" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台湾频道",WXTV (480p)
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China (720p)" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="内地频道",ABN China (720p)
@@ -111,6 +127,8 @@ http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="内地频道",CETV-3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-name="Changsha News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="内地频道",Changsha News Channel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="Chaozhou Public Channel" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="内地频道",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-name="Chifeng Comprehensive News Chanel" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="内地频道",Chifeng Comprehensive News Chanel

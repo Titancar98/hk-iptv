@@ -1,4 +1,8 @@
 香港频道,#genre#
 RTHK TV 31 (香港电台31),https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+HOY 76,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+HOY 77,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+HOY 78,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
