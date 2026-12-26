@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated: 2026-12-25 08:22:32 UTC | Channels: 257
+# Updated: 2026-12-26 07:58:33 UTC | Channels: 256
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31 (香港电台31)" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港频道",RTHK TV 31 (香港电台31)
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-name="Asian Drama (1080p)" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="香港频道",Asian Drama (1080p)
@@ -13,11 +13,11 @@ http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 #EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-name="Hong Kong International Business Channel (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="香港频道",Hong Kong International Business Channel (1080p) [Geo-blocked]
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 #EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-name="HOY 76" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" group-title="香港频道",HOY 76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 #EXTINF:-1 tvg-id="HOY77.hk@SD" tvg-name="HOY 77" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png" group-title="香港频道",HOY 77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-name="HOY 78" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" group-title="香港频道",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" tvg-name="HOY Infotainment (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="香港频道",HOY Infotainment (1080p) [Geo-blocked]
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-id="HOYTV.hk@SD" tvg-name="HOY TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/NfVZPTT.png" group-title="香港频道",HOY TV (1080p) [Geo-blocked]
@@ -27,11 +27,11 @@ http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-name="Mei Ah Movie Channel (1080p)" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="香港频道",Mei Ah Movie Channel (1080p)
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 #EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" tvg-name="now Baogu Movies" tvg-logo="https://i.imgur.com/3BnztrM.png" group-title="香港频道",now Baogu Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 #EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" tvg-name="now Baogu Superstars" tvg-logo="https://i.imgur.com/d2atGOi.png" group-title="香港频道",now Baogu Superstars
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-name="now Chinese Drama Channel" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="香港频道",now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV (1080p)" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港频道",Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-name="Phoenix Chinese Channel (720p)" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="香港频道",Phoenix Chinese Channel (720p)
@@ -49,7 +49,7 @@ https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-name="ViuTV (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" group-title="香港频道",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-id="ViuTVsix.hk@SD" tvg-name="ViuTVsix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png" group-title="香港频道",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-name="Canal Macau (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="澳门频道",Canal Macau (720p) [Not 24/7]
 https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 #EXTINF:-1 tvg-id="LotusTV.mo@SD" tvg-name="Lotus TV (720p)" tvg-logo="https://i.imgur.com/7j8Lnog.png" group-title="澳门频道",Lotus TV (720p)
@@ -72,7 +72,7 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-name="Cinemax Asia Taiwan (1080p)" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="台湾频道",Cinemax Asia Taiwan (1080p)
 http://125.227.210.55:1001/VideoInput/play.ts
 #EXTINF:-1 tvg-id="CTiEntertainment.tw@SD" tvg-name="CTi Entertainment" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="台湾频道",CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-name="CTi Variety (720p)" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="台湾频道",CTi Variety (720p)
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="CTS.tw@SD" tvg-name="CTS (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png" group-title="台湾频道",CTS (1080p)
@@ -92,11 +92,11 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-name="EBC Foreign Movie" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="台湾频道",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="EBCMovie.tw@SD" tvg-name="EBC Movie" tvg-logo="https://i.imgur.com/wCHFqoD.png" group-title="台湾频道",EBC Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-name="EBC News (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="台湾频道",EBC News (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCVariety.tw@SD" tvg-name="EBC Variety" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="台湾频道",EBC Variety
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-id="FTV.tw@SD" tvg-name="FTV (Taiwan) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="台湾频道",FTV (Taiwan) (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-name="FTV One (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="台湾频道",FTV One (720p) [Not 24/7]
@@ -132,13 +132,13 @@ http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia (1080p)" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台湾频道",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="VideolandDrama.tw@SD" tvg-name="Videoland Drama" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="台湾频道",Videoland Drama
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 #EXTINF:-1 tvg-id="VideolandMaxTV.tw@SD" tvg-name="Videoland Max TV" tvg-logo="https://i.imgur.com/YGOpkiy.png" group-title="台湾频道",Videoland Max TV
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 #EXTINF:-1 tvg-id="VideolandMovie.tw@SD" tvg-name="Videoland Movie" tvg-logo="https://i.imgur.com/nrurO3e.png" group-title="台湾频道",Videoland Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
 #EXTINF:-1 tvg-id="VideolandSports.tw@SD" tvg-name="Videoland Sports" tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="台湾频道",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-name="WXTV (480p)" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台湾频道",WXTV (480p)
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China (720p)" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="内地频道",ABN China (720p)
@@ -290,7 +290,7 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-name="Guizhou TV (2160p)" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="内地频道",Guizhou TV (2160p)
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="内地频道",Harbin Comprehensive News Channel
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="内地频道",Harbin Movie Channel
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-name="Hebei TV (540p)" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="内地频道",Hebei TV (540p)
@@ -438,8 +438,6 @@ https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-name="Xinjiang TV 3" tvg-logo="https://i.imgur.com/l8S5qQB.png" group-title="内地频道",Xinjiang TV 3
 http://110.153.180.106:55555/out_2/index.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" tvg-name="Xinjiang TV 5" tvg-logo="https://i.imgur.com/PARupWK.png" group-title="内地频道",Xinjiang TV 5
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" tvg-name="Xinjiang TV 8" tvg-logo="https://i.imgur.com/JJw1Ndc.png" group-title="内地频道",Xinjiang TV 8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" tvg-name="Xizang TV Chinese" tvg-logo="https://i.imgur.com/V0v3ST5.png" group-title="内地频道",Xizang TV Chinese
