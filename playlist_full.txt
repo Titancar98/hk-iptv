@@ -24,9 +24,6 @@ RTHK TV 34 (1080p) [Geo-blocked],https://rthktv34-live.akamaized.net/hls/live/21
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTVsix,http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
-HOY TV Ⓖ,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
-TVB News Channel,https://tvp22.sky4k.top/index1.php
-TVB Finance (Sports & Information Channel),https://tvp22.sky4k.top/index2.php
 
 澳门频道,#genre#
 Canal Macau (720p) [Not 24/7],https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
@@ -35,7 +32,6 @@ TDM Entertainment (720p),https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 TDM Ou Mun (720p),http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDM Sports (720p),https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
-TDM Information,https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
 台湾频道,#genre#
 AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts
@@ -59,7 +55,7 @@ FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
 Good 2 (720p),https://live.streamingfast.net/osmflivech2.m3u8
 Good TV (Taiwan) (720p) [Not 24/7],https://live.streamingfast.net/osmflivech1.m3u8
-Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+Hakka TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 HBO Asia Taiwan (1080p),http://125.227.210.55:1003/VideoInput/play.ts
 Indigenous TV (720p),http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
@@ -69,7 +65,7 @@ SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 Supreme Master TV (720p),https://lbs-us1.suprememastertv.com/720p.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 TTV (Taiwan) (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
-TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
+TTV News [Not 24/7],https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 TVBS News [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 Videoland Drama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
@@ -77,17 +73,6 @@ Videoland Max TV,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 Videoland Movie,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
 Videoland Sports,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-CTV (中視) Ⓨ,https://www.youtube.com/c/twctvnews/live
-CTV News Channel (中視新聞台) Ⓨ,https://www.youtube.com/watch?v=TCnaIE_SAtM
-PTS (公視主頻) Ⓨ,https://www.youtube.com/channel/UCXgIO9jJVsX5_2ideiSkfvA/live
-PTS Taigi (公視台語台) Ⓨ Ⓖ,https://www.youtube.com/watch?v=6KlRR_DGhmI
-TaiwanPlus Ⓨ,https://www.youtube.com/watch?v=dZp87qnWelE
-FTV News (民視新聞台) Ⓨ,https://www.youtube.com/watch?v=ylYJSBUgaMA
-FTV Taiwan (民視台灣台),http://seb.sason.top/ptv/ftv.php?id=tw
-TTV Main Channel (臺灣電視台) Ⓨ Ⓖ,https://www.youtube.com/watch?v=uDqQo8a7Xmk
-TTV News (台視新聞台) Ⓨ,https://www.youtube.com/@TTV_NEWS/live
-Congress Channel 1 Ⓨ,https://www.youtube.com/watch?v=x6XVbD7Ln78
-Congress Channel 2 Ⓨ,https://www.youtube.com/watch?v=Lj8OWF6nzcg
 
 内地频道,#genre#
 ABN China (720p),https://mediaserver.abnvideos.com/streams/abnchina.m3u8
@@ -160,7 +145,7 @@ Fujian Children's Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hl
 Fujian Comprehensive Channel,http://120.39.52.202:5140/福建综合
 Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Golden Eagle Cartoon (576p),http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
-Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+Guangdong Satellite TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
