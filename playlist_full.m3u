@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated: 2026-12-30 08:50:21 UTC | Channels: 254
+# Updated: 2026-12-31 08:49:11 UTC | Channels: 258
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31 (香港电台31)" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港频道",RTHK TV 31 (香港电台31)
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-name="Asian Drama (1080p)" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="香港频道",Asian Drama (1080p)
@@ -32,6 +32,8 @@ http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-name="now Chinese Drama Channel" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="香港频道",now Chinese Drama Channel
 http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-name="Pearl" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="香港频道",Pearl
+http://27.41.251.17:1080/hls/568/index.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV (1080p)" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港频道",Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-name="Phoenix Chinese Channel (720p)" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="香港频道",Phoenix Chinese Channel (720p)
@@ -105,6 +107,8 @@ https://live.streamingfast.net/osmflivech1.m3u8
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-name="Indigenous TV (720p)" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="台湾频道",Indigenous TV (720p)
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV.tw@SD" tvg-name="MTV (Taiwan)" tvg-logo="https://i.imgur.com/b9rvTjr.png" group-title="台湾频道",MTV (Taiwan)
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 #EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-name="NTD TV Asia-Pacific" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="台湾频道",NTD TV Asia-Pacific
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-name="PTS 3" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="台湾频道",PTS 3
@@ -235,6 +239,8 @@ http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-name="Changsha News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="内地频道",Changsha News Channel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 tvg-id="ChaozhouComprehensiveChannel.cn@SD" tvg-name="Chaozhou Comprehensive Channel" tvg-logo="https://i.imgur.com/S7GlCi4.png" group-title="内地频道",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="Chaozhou Public Channel" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="内地频道",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="CHCAction.cn@SD" tvg-name="CHC Action (1080p)" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="内地频道",CHC Action (1080p)
@@ -273,6 +279,8 @@ http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 http://120.39.52.202:5140/福建综合
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-name="Fujian Straits TV" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="内地频道",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn@SD" tvg-name="Global Travel Channel" tvg-logo="https://i.imgur.com/7qpMDZx.png" group-title="内地频道",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-name="Golden Eagle Cartoon (576p)" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="内地频道",Golden Eagle Cartoon (576p)
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="Guangdong Satellite TV [Not 24/7]" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="内地频道",Guangdong Satellite TV [Not 24/7]

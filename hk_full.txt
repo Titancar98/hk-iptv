@@ -15,6 +15,7 @@ Mei Ah Movie Channel (1080p),http://103.172.187.30:12000/stream/mytv/null-2/mast
 now Baogu Movies,http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 now Baogu Superstars,http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 now Chinese Drama Channel,http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
+Pearl,http://27.41.251.17:1080/hls/568/index.m3u8
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
 Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
